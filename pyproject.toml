@@ -13,7 +13,7 @@ authors = [{ name = "Ishaan Jindal" }]
 dependencies = [
   "anyio==4.16.0",
   "mcp==1.30.0",
-  "PyYAML==6.0.3",
+  "PyYAML==6.0.4",
 ]
 
 [project.scripts]
